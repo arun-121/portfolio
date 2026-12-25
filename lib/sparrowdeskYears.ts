@@ -113,15 +113,15 @@ export const JOURNEY: (Year | Step)[] = [
   },
   {
     kind: "step",
-    date: "Oct 2026",
-    text: "Moved Copilot from seats to credits",
-    note: "AI calls now report their token usage, and credits are charged from what each call actually cost",
+    date: "Oct–Nov 2026",
+    text: "Moved Copilot from per‑seat billing to metered credits",
+    note: "Each AI feature uses a different number of tokens, so per‑seat pricing didn’t fit. Existing paying customers moved to usage‑based credits, with 0 migration failures",
   },
   {
     kind: "step",
     date: "Oct–Nov 2026",
     text: "Rebuilt the AI inbox filter: a classifier first, an LLM only if unsure",
-    note: "On a realistic test setup: median decision time 5 s → 0.2 s, and 2 in 3 searches skip the LLM",
+    note: "A classifier answers first and an LLM only if unsure: p50 5 s → 0.2 s, and 2 in 3 searches skip the LLM (test setup)",
   },
   {
     kind: "step",

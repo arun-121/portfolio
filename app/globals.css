@@ -1178,9 +1178,8 @@ body::before {
 .storyFacts { display: grid; gap: 8px; }
 .storyFacts p { margin: 0; max-width: 36em; font-size: 15px; line-height: 24px; color: var(--muted); text-wrap: pretty; }
 
-/* the end: a thank-you and the way back */
+/* the end: the way back */
 .storyEnd { padding: 0 24px 64px; display: grid; gap: 14px; justify-items: start; }
-.storyEnd p { margin: 0; font-family: var(--serif); font-size: 20px; line-height: 28px; color: var(--ink); }
 .storyBack, .expStory {
   display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; font-size: 15px; line-height: 24px; color: var(--muted);
   background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
