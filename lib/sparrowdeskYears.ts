@@ -113,15 +113,15 @@ export const JOURNEY: (Year | Step)[] = [
   },
   {
     kind: "step",
-    date: "Oct 2026",
-    text: "Moved Copilot from seats to credits",
-    note: "AI calls now report their token usage, and credits are charged from what each call actually cost",
+    date: "Oct–Nov 2026",
+    text: "Moved Copilot from per‑seat billing to metered credits, and migrated the seat holders",
+    note: "Two credit pools, Copilot per agent and Account Intelligence per account. All 13 AI Lambdas I tested now return token_usage, so each call is charged its measured cost. I classified 16 operations (10 Copilot, 6 Account Intelligence) into the pools, then retired seat sales. The production migration on 10 Nov, run through the real migration path, granted plan credits to 13 agents and 7 Account Intelligence rows with 0 failures and no credit errors after deploy",
   },
   {
     kind: "step",
     date: "Oct–Nov 2026",
     text: "Rebuilt the AI inbox filter: a classifier first, an LLM only if unsure",
-    note: "On a realistic test setup: median decision time 5 s → 0.2 s, and 2 in 3 searches skip the LLM",
+    note: "A typed classifier (jev) decides first; the LLM is a fallback only when confidence is low, so the AI server stays thin and helpdesk supplies every field value. On a realistic test setup: p50 decision latency 5 s → 0.2 s and 67% of searches never reach the LLM. The remaining third, the LLM fallback path, sets the tail latency, so it is gated on confidence thresholds rather than the average being tuned. Cost per search ~14 → 0.43 credits, accuracy 85–92%, checked in Langfuse traces and Loki",
   },
   {
     kind: "step",
