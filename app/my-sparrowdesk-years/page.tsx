@@ -108,7 +108,6 @@ export default function MySparrowDeskYears() {
           </Reveal>
 
           <footer className="storyEnd">
-            <p>Thank you to everyone at SparrowDesk I worked with.</p>
             <Link href="/" className="storyBack">
               <ArrowLeft size={14} weight="bold" aria-hidden />
               Back home

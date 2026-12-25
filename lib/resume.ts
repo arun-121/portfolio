@@ -24,7 +24,7 @@ export const RESUME = {
         "Worked on the SparrowDesk Gmail Add-on from scoping through development, validation, and public release on the Google Workspace Marketplace.",
         "Implemented third-party integrations with Stripe, Jira, Linear, and HubSpot, covering authentication, API contracts, and data mapping.",
         "Built reusable UI components, including filters and nested dropdowns, with the Twigs design system.",
-        "Moved Copilot, SparrowDesk’s AI assistant, from fixed per-seat plans to usage-based credits for existing paying customers: 34 accounts holding 1,300+ seats.",
+        "Moved Copilot, SparrowDesk’s AI assistant, from per-seat plans to usage-based credits, because each AI feature uses a different number of tokens. Moved existing paying customers: 34 accounts holding 1,300+ seats.",
         "Metered AI usage: made 13 AWS Lambda AI services report token usage, so each request is charged on what it actually cost.",
         "Split credits into two pools, per agent for Copilot and per account for Account Intelligence, sold as add-ons to the main subscription.",
         "Retired seat sales and ran the production migration with 0 failures and no credit errors after deploy.",
